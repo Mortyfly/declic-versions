@@ -29,6 +29,7 @@
   button.ghost { background: transparent; color: var(--accent); }
   .ok { color: #30d158; font-weight: 600; }
   .err { color: #ff453a; }
+  .muted { font-size: 14px; margin-top: 12px; }
   .item { padding: 10px 0; border-top: 1px solid var(--line); }
   .item:first-child { border-top: 0; }
   .item strong { display: block; color: var(--ink); }
@@ -72,6 +73,7 @@
 <div class="card" id="histCard" hidden>
   <h2 data-t="hist.t">Dernières notifications</h2>
   <div id="hist"></div>
+  <p class="muted" data-t="hist.p">« Voir dans la télécommande » s'ouvre dans une fenêtre Safari, sur le Wi-Fi de la maison. « OK » pour revenir.</p>
 </div>
 
 <script>
@@ -86,6 +88,7 @@ const TX = {
   "enable.b": "Turn on", "on.t": "Notifications on",
   "on.p": "To keep the Home Screen tidy, this icon can go on a hidden page: long-press the Home Screen › dots at the bottom › untick the page. Notifications keep coming.",
   "on.b": "Turn on again", "hist.t": "Latest notifications",
+  "hist.p": "“View in the remote” opens in a Safari window, on the home Wi-Fi. “Done” to come back.",
 };
 if (EN) { document.documentElement.lang = "en"; document.querySelectorAll("[data-t]").forEach((el) => { if (TX[el.dataset.t]) el.textContent = TX[el.dataset.t]; }); }
 const tr = (fr, en) => (EN ? en : fr);
@@ -146,7 +149,7 @@ async function history() {
     it.append(t, s, p);
     if (m.url && /^https?:\/\//.test(m.url)) {
       const a = document.createElement("a"); a.href = m.url; a.rel = "noopener";
-      a.textContent = m.choices && m.choices.length ? tr("Répondre", "Answer") : tr("Ouvrir", "Open");
+      a.textContent = m.choices && m.choices.length ? tr("Répondre", "Answer") : tr("Voir dans la télécommande", "View in the remote");
       it.append(document.createElement("br"), a);
     }
     box.append(it);

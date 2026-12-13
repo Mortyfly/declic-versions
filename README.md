@@ -1,28 +1,28 @@
 <p align="center"><b>Français</b> · <a href="README.en.md">English</a></p>
 
-<p align="center"><img src="images/fr/01-accueil.png" alt="Déclic : le PC à portée de clic" width="100%"></p>
+<p align="center"><img src="images/fr/01-accueil.png" alt="Declic : le PC à portée de clic" width="100%"></p>
 
-# Déclic
+# Declic
 
 **Raccourcis, télécommande et automatisations pour Windows, avec le téléphone en renfort.**
 
-Déclic réunit dans une seule appli légère ce qui demande d'habitude plusieurs
+Declic réunit dans une seule appli légère ce qui demande d'habitude plusieurs
 outils : des raccourcis à composer sans code, une télécommande sur iPhone,
 iPad ou Android, une recherche au clavier, un presse-papier partagé avec le
 téléphone et des automatisations qui se lancent toutes seules.
 
 <p align="center">
-  <a href="https://github.com/Mortyfly/declic-versions/releases/latest/download/Declic.exe"><b>⬇ Télécharger Déclic pour Windows</b></a>
+  <a href="https://github.com/Mortyfly/declic-versions/releases/latest/download/Declic.exe"><b>⬇ Télécharger Declic pour Windows</b></a>
   &nbsp;·&nbsp;
   <a href="https://github.com/Mortyfly/declic-versions/releases/latest">Notes de version</a>
 </p>
 
 <p align="center">
   <a href="https://mortyfly.github.io/declic-versions/"><img src="video/apercu-fr.jpg" alt="Video" width="100%"></a><br>
-  <sub>▶ Présentation en vidéo (78 s) : <a href="https://mortyfly.github.io/declic-versions/">le site de Déclic</a></sub>
+  <sub>▶ Présentation en vidéo (78 s) : <a href="https://mortyfly.github.io/declic-versions/">le site de Declic</a></sub>
 </p>
 
-> Déclic est en **bêta**. Aucun compte, aucune inscription, aucune publicité.
+> Declic est en **bêta**. Aucun compte, aucune inscription, aucune publicité.
 
 ---
 
@@ -115,5 +115,5 @@ le réseau local. Détails : [politique de confidentialité](CONFIDENTIALITE.md)
 
 ---
 
-<sub>Déclic est édité par MortyFly. Ce dépôt héberge les versions publiées et le site ; le code source est dans <a href="https://github.com/Mortyfly/declic">Mortyfly/declic</a> (GPL v3) ;
+<sub>Declic est édité par MortyFly. Ce dépôt héberge les versions publiées et le site ; le code source est dans <a href="https://github.com/Mortyfly/declic">Mortyfly/declic</a> (GPL v3) ;
 les noms et logos d'applications tierces appartiennent à leurs propriétaires.</sub>

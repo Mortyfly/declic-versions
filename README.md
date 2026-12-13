@@ -17,6 +17,11 @@ téléphone et des automatisations qui se lancent toutes seules.
   <a href="https://github.com/Mortyfly/declic-versions/releases/latest">Notes de version</a>
 </p>
 
+<p align="center">
+  <a href="https://mortyfly.github.io/declic-versions/"><img src="video/apercu-fr.jpg" alt="Video" width="100%"></a><br>
+  <sub>▶ Présentation en vidéo (78 s) : <a href="https://mortyfly.github.io/declic-versions/">le site de Déclic</a></sub>
+</p>
+
 > Déclic est en **bêta**. Aucun compte, aucune inscription, aucune publicité.
 
 ---
@@ -110,5 +115,5 @@ le réseau local. Détails : [politique de confidentialité](CONFIDENTIALITE.md)
 
 ---
 
-<sub>Déclic est édité par MortyFly. Ce dépôt héberge les versions publiées ;
+<sub>Déclic est édité par MortyFly. Ce dépôt héberge les versions publiées et le site ; le code source est dans <a href="https://github.com/Mortyfly/declic">Mortyfly/declic</a> (GPL v3) ;
 les noms et logos d'applications tierces appartiennent à leurs propriétaires.</sub>

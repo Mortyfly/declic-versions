@@ -17,6 +17,11 @@ run on their own.
   <a href="https://github.com/Mortyfly/declic-versions/releases/latest">Release notes</a>
 </p>
 
+<p align="center">
+  <a href="https://mortyfly.github.io/declic-versions/en/"><img src="video/apercu-en.jpg" alt="Video" width="100%"></a><br>
+  <sub>▶ 78-second video tour: <a href="https://mortyfly.github.io/declic-versions/en/">the Déclic website</a></sub>
+</p>
+
 > Déclic is in **beta**. No account, no sign-up, no ads.
 
 ---
@@ -106,4 +111,4 @@ Details (in French): [privacy policy](CONFIDENTIALITE.md).
 ---
 
 <sub>Déclic is published by MortyFly. This repository hosts the released
-versions; third-party app names and logos belong to their owners.</sub>
+versions and the website; the source code lives in <a href="https://github.com/Mortyfly/declic">Mortyfly/declic</a> (GPL v3); third-party app names and logos belong to their owners.</sub>

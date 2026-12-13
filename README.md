@@ -1,5 +1,7 @@
 <p align="center"><b>Français</b> · <a href="README.en.md">English</a></p>
 
+<p align="center"><a href="https://ko-fi.com/mortyfly"><img src="https://img.shields.io/badge/Ko--fi-soutenir%20Declic-FF5E5B?logo=ko-fi&logoColor=white" alt="Soutenir Declic sur Ko-fi"></a></p>
+
 <p align="center"><img src="images/fr/01-accueil.png" alt="Declic : le PC à portée de clic" width="100%"></p>
 
 # Declic

@@ -108,10 +108,11 @@ No account, no usage statistics, no trackers. Shortcuts and settings stay on
 the PC; the phone connects straight to the PC over the local network.
 Details (in French): [privacy policy](CONFIDENTIALITE.md).
 
-## Support
+## Say thanks
 
-Declic is free and will stay free. To chip in:
-[a coffee on Ko-fi](https://ko-fi.com/mortyfly). Nothing extra to unlock.
+Declic is free, complete, and will stay that way. If it's useful, a
+thank-you is always welcome: [a coffee on Ko-fi](https://ko-fi.com/mortyfly),
+any amount, whatever feels right. Nothing to unlock in return.
 
 ---
 

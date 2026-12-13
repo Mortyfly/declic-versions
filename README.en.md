@@ -18,8 +18,8 @@ run on their own.
 </p>
 
 <p align="center">
-  <a href="https://mortyfly.github.io/declic-versions/en/"><img src="video/apercu-en.jpg" alt="Video" width="100%"></a><br>
-  <sub>▶ 78-second video tour: <a href="https://mortyfly.github.io/declic-versions/en/">the Declic website</a></sub>
+  <a href="https://declic.run/en/"><img src="video/apercu-en.jpg" alt="Video" width="100%"></a><br>
+  <sub>▶ 78-second video tour: <a href="https://declic.run/en/">the Declic website</a></sub>
 </p>
 
 > Declic is in **beta**. No account, no sign-up, no ads.

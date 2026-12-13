@@ -18,8 +18,8 @@ téléphone et des automatisations qui se lancent toutes seules.
 </p>
 
 <p align="center">
-  <a href="https://mortyfly.github.io/declic-versions/"><img src="video/apercu-fr.jpg" alt="Video" width="100%"></a><br>
-  <sub>▶ Présentation en vidéo (78 s) : <a href="https://mortyfly.github.io/declic-versions/">le site de Declic</a></sub>
+  <a href="https://declic.run/"><img src="video/apercu-fr.jpg" alt="Video" width="100%"></a><br>
+  <sub>▶ Présentation en vidéo (78 s) : <a href="https://declic.run/">le site de Declic</a></sub>
 </p>
 
 > Declic est en **bêta**. Aucun compte, aucune inscription, aucune publicité.

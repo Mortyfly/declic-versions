@@ -115,9 +115,9 @@ le réseau local. Détails : [politique de confidentialité](CONFIDENTIALITE.md)
 
 ## Dire merci
 
-Declic est gratuit, complet, et le restera. S'il rend service, un merci
-est toujours possible : [un café sur Ko-fi](https://ko-fi.com/mortyfly), du
-montant de son choix, selon l'envie et les moyens. Rien à débloquer en échange.
+Declic est gratuit et le restera. S'il rend service, [un café sur
+Ko-fi](https://ko-fi.com/mortyfly), du montant de son choix, est une façon de
+dire merci.
 
 ---
 

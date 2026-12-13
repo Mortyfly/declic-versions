@@ -110,9 +110,8 @@ Details (in French): [privacy policy](CONFIDENTIALITE.md).
 
 ## Say thanks
 
-Declic is free, complete, and will stay that way. If it's useful, a
-thank-you is always welcome: [a coffee on Ko-fi](https://ko-fi.com/mortyfly),
-any amount, whatever feels right. Nothing to unlock in return.
+Declic is free and will stay free. If it's useful, [a coffee on
+Ko-fi](https://ko-fi.com/mortyfly), any amount, is a way to say thanks.
 
 ---
 

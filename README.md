@@ -113,6 +113,11 @@ Aucun compte, aucune statistique d'usage, aucun traceur. Raccourcis et
 réglages restent sur le PC ; le téléphone se connecte directement au PC sur
 le réseau local. Détails : [politique de confidentialité](CONFIDENTIALITE.md).
 
+## Soutenir
+
+Declic est gratuit et le restera. Pour donner un coup de pouce :
+[un café sur Ko-fi](https://ko-fi.com/mortyfly). Rien de plus à débloquer.
+
 ---
 
 <sub>Declic est édité par MortyFly. Ce dépôt héberge les versions publiées et le site ; le code source est dans <a href="https://github.com/Mortyfly/declic">Mortyfly/declic</a> (GPL v3) ;

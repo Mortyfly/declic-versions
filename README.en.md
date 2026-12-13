@@ -106,12 +106,18 @@ language, can be changed in the settings).
 
 No account, no usage statistics, no trackers. Shortcuts and settings stay on
 the PC; the phone connects straight to the PC over the local network.
-Details (in French): [privacy policy](CONFIDENTIALITE.md).
+Details: [privacy policy](PRIVACY.md).
 
 ## Say thanks
 
 Declic is free and will stay free. If it's useful, [a coffee on
 Ko-fi](https://ko-fi.com/mortyfly), any amount, is a way to say thanks.
+
+## Code signing policy
+
+Free code signing provided by SignPath.io, certificate by SignPath
+Foundation (being set up). Roles, builds and privacy:
+[code signing policy](CODE_SIGNING_POLICY.md).
 
 ---
 

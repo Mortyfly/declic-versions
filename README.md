@@ -119,6 +119,12 @@ Declic est gratuit et le restera. S'il rend service, [un café sur
 Ko-fi](https://ko-fi.com/mortyfly), du montant de son choix, est une façon de
 dire merci.
 
+## Code signing policy
+
+Free code signing provided by SignPath.io, certificate by SignPath
+Foundation (en cours de mise en place). Rôles, compilation et vie privée :
+[code signing policy](CODE_SIGNING_POLICY.md) (en anglais).
+
 ---
 
 <sub>Declic est édité par MortyFly. Ce dépôt héberge les versions publiées et le site ; le code source est dans <a href="https://github.com/Mortyfly/declic">Mortyfly/declic</a> (GPL v3) ;

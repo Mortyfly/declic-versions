@@ -113,6 +113,17 @@ Aucun compte, aucune statistique d'usage, aucun traceur. Raccourcis et
 réglages restent sur le PC ; le téléphone se connecte directement au PC sur
 le réseau local. Détails : [politique de confidentialité](CONFIDENTIALITE.md).
 
+## Créer et partager
+
+- **Raccourcis** : chacun s'exporte en fichier `.declic`, qui s'installe par
+  glisser-déposer sur Declic.
+- **Connexions** : une appli avec une API se pilote avec un simple fichier
+  JSON (`.declicplugin`), sans programme. Guide :
+  [créer une connexion](https://github.com/Mortyfly/declic/blob/main/src/web/dev/CONNEXIONS.md).
+- **Forum** : partages, idées et questions sur
+  [les Discussions](https://github.com/Mortyfly/declic-versions/discussions).
+  Les bugs restent dans les [Issues](https://github.com/Mortyfly/declic-versions/issues).
+
 ## Dire merci
 
 Declic est gratuit et le restera. S'il rend service, [un café sur

@@ -108,6 +108,17 @@ No account, no usage statistics, no trackers. Shortcuts and settings stay on
 the PC; the phone connects straight to the PC over the local network.
 Details: [privacy policy](PRIVACY.md).
 
+## Create & share
+
+- **Shortcuts**: each one exports to a `.declic` file that installs by drag
+  and drop onto Declic.
+- **Connections**: any app with an API can be controlled with a plain JSON
+  file (`.declicplugin`), no program needed. Guide:
+  [build a connection](https://github.com/Mortyfly/declic/blob/main/src/web/dev/CONNECTIONS.md).
+- **Forum**: shared shortcuts, ideas and questions in
+  [Discussions](https://github.com/Mortyfly/declic-versions/discussions).
+  Bugs go to [Issues](https://github.com/Mortyfly/declic-versions/issues).
+
 ## Say thanks
 
 Declic is free and will stay free. If it's useful, [a coffee on

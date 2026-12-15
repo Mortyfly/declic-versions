@@ -13,7 +13,7 @@
 <link rel="icon" href="../notif/icon-192.png">
 <link rel="preload" href="../assets/fonts/barlow-condensed-700.woff2" as="font" type="font/woff2" crossorigin>
 <script>try{var c=new URLSearchParams(location.search).get("lang");if(c)localStorage.setItem("declic.lang",c);}catch(_){}</script>
-<link rel="stylesheet" href="../assets/site.css?v=864ec1d0">
+<link rel="stylesheet" href="../assets/site.css?v=188c503f">
 <link rel="stylesheet" href="../assets/ui.css?v=0f83ec6d">
 </head>
 <body>
@@ -219,6 +219,20 @@
 </div></section>
 
 <div class="marquee" aria-hidden="true"><div class="mrow"><span><i></i>OBS Studio</span><span><i></i>Discord</span><span><i></i>Steam</span><span><i></i>Home Assistant</span><span><i></i>Philips Hue</span><span><i></i>Elgato Key Light</span><span><i></i>Voicemeeter</span><span><i></i>OBS Studio</span><span><i></i>Discord</span><span><i></i>Steam</span><span><i></i>Home Assistant</span><span><i></i>Philips Hue</span><span><i></i>Elgato Key Light</span><span><i></i>Voicemeeter</span></div><div class="mrow rev"><span><i></i>Nanoleaf</span><span><i></i>Govee</span><span><i></i>Shelly</span><span><i></i>WLED</span><span><i></i>VLC</span><span><i></i>Webhooks</span><span><i></i>Soundboard</span><span><i></i>Plugins</span><span><i></i>Nanoleaf</span><span><i></i>Govee</span><span><i></i>Shelly</span><span><i></i>WLED</span><span><i></i>VLC</span><span><i></i>Webhooks</span><span><i></i>Soundboard</span><span><i></i>Plugins</span></div></div>
+
+<section class="sec perf-sec"><div class="wrap">
+  <p class="kicker" data-reveal>Performance by design</p>
+  <h2 data-reveal>Powerful when needed. Lightweight when idle.</h2>
+  <p class="sub" data-reveal>Declic is mainly written in Go and adapts its memory use to what you&#x27;re doing: it goes up during a search or a transfer, then Declic hands the resources it no longer needs back to Windows.</p>
+  <div class="perf" data-reveal>
+    <svg class="perf-graph" viewBox="0 0 600 200" preserveAspectRatio="none" aria-hidden="true">
+      <path class="perf-area" d="M0,150 L110,150 L140,40 L280,40 L310,130 L430,128 L470,150 L600,150 L600,200 L0,200 Z"/>
+      <path class="perf-line" pathLength="1" vector-effect="none" d="M0,150 L110,150 L140,40 L280,40 L310,130 L430,128 L470,150 L600,150"/>
+    </svg>
+    <div class="perf-stats"><div class="perf-stat"><b><small class="approx">≈</small>60<small> MB</small></b><strong>At idle</strong><span>All Declic processes combined.</span></div><div class="perf-stat"><b><small class="approx">≈</small>150<small> MB</small></b><strong>In active use</strong><span>Searching, sending a file, copying text from a screenshot.</span></div><div class="perf-stat"><b><small class="approx">≈</small>80<small> MB</small></b><strong>After 1 minute</strong><span>The launcher goes to sleep and releases most of its memory, while staying ready to reopen without reloading.</span></div><div class="perf-stat"><b><small class="approx">≈</small>60<small> MB</small></b><strong>After a few idle minutes</strong><span>After a longer idle period, Declic also frees the unused resources of its main process.</span></div></div>
+  </div>
+  <p class="perf-note" data-reveal>Measured on a Windows 11 PC with Task Manager. Actual usage varies with hardware and enabled modules.</p>
+</div></section>
 
 <section class="sec" style="padding-top:20px"><div class="wrap">
   <p class="kicker" data-reveal>The little extras</p>

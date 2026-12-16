@@ -17,6 +17,8 @@ téléphone et des automatisations qui se lancent toutes seules.
   <a href="https://github.com/Mortyfly/declic-versions/releases/latest/download/Declic.exe"><b>⬇ Télécharger Declic pour Windows</b></a>
   &nbsp;·&nbsp;
   <a href="https://github.com/Mortyfly/declic-versions/releases/latest">Notes de version</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/Mortyfly/declic">Code source (GPL v3)</a>
 </p>
 
 <p align="center">

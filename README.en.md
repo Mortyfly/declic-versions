@@ -17,6 +17,8 @@ run on their own.
   <a href="https://github.com/Mortyfly/declic-versions/releases/latest/download/Declic.exe"><b>⬇ Download Declic for Windows</b></a>
   &nbsp;·&nbsp;
   <a href="https://github.com/Mortyfly/declic-versions/releases/latest">Release notes</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/Mortyfly/declic">Source code (GPL v3)</a>
 </p>
 
 <p align="center">
